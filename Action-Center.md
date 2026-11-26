@@ -4,7 +4,7 @@
 
 *Italiano: [[Centro azioni|Action-Center-it]]*
 
-> **New in `v0.9.0`**, the next release. Nothing on this page has been checked in the real game.
+> **New in `v0.9.0`**. Nothing on this page has been checked in the real game.
 
 The **Action Center** is one list of the things that **wait for you**: you do not have to look through every view to find them. Open it with its tab, the first one of the Accord panel, or with `/accord inbox`.
 
@@ -41,7 +41,7 @@ The chips on top show **All** lines or those of one kind: *Groups*, *Bank*, *Cra
 
 ## Notices
 
-> **New in `v0.9.0`**, the next release. Nothing of the notices has been checked in the real game; in particular, which sounds the game offers.
+> **New in `v0.9.0`**. Nothing of the notices has been checked in the real game; in particular, which sounds the game offers.
 
 The second page of the Action Center, **Notices**, is the history of what the addon told you, the newest first. The name of the page shows how many you have **not read**: *Notices (3)*.
 
@@ -80,7 +80,7 @@ The two switches for new requests and for decisions are the same as before, with
 
 ## Quiet hours
 
-> **New in `v0.9.0`**, the next release. Nothing of the quiet hours has been checked in the real game.
+> **New in `v0.9.0`**. Nothing of the quiet hours has been checked in the real game.
 
 A notice **waits** instead of showing in chat, on screen or with a sound:
 
@@ -94,7 +94,7 @@ When nothing holds them any more, the waiting notices come out **once, in the or
 
 ## Summary at login
 
-> **New in `v0.9.0`**, the next release. Nothing of the summary at login has been checked in the real game.
+> **New in `v0.9.0`**. Nothing of the summary at login has been checked in the real game.
 
 A few seconds after you **log in** (not after a `/reload`), the addon says what changed **since your last session** in this guild:
 
