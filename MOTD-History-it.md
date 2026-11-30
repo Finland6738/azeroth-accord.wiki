@@ -1,12 +1,12 @@
 <!-- Generated from docs/wiki in the azeroth-accord repository by tools/sync_wiki.py. Do not edit this page here: changes are overwritten. Edit docs/wiki and open a pull request. -->
 
-# Storico del MOTD
+# Storico MOTD
 
 *English: [[MOTD History|MOTD-History]]*
 
 > **Novità della `v0.14.0`**. Niente di questa pagina è stato verificato nel gioco vero.
 
-La pagina **Storico del MOTD** conserva i messaggi del giorno passati della tua gilda, così puoi leggere quelli che hai perso. Si apre con l'icona **Home** del pannello Accord e la scheda **Storico del MOTD**, o con `/accord motd`. Accord legge soltanto il messaggio della gilda: non lo cambia mai.
+La pagina **Storico MOTD** conserva i messaggi del giorno passati della tua gilda, così puoi leggere quelli che hai perso. Si apre con l'icona **Home** del pannello Accord e la scheda **Storico MOTD**, o con `/accord motd`. Accord legge soltanto il messaggio della gilda: non lo cambia mai.
 
 ## Leggere
 
