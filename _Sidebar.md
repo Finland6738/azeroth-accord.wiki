@@ -7,6 +7,7 @@
 - [[Interface Tour|Interface-Tour]]
 - [[Commands|Commands]]
 - [[Settings|Settings]]
+- [[Languages|Languages]]
 
 **Features**
 - [[Action Center|Action-Center]]
