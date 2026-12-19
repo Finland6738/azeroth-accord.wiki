@@ -41,6 +41,7 @@
 **Coming with the new sync (not active yet)**
 - [[Two versions of the same thing|Two-Versions]]
 - [[Your key|Your-Key]]
+- [[Bringing the old data over|Bringing-Over]]
 
 **Reference**
 - [[FAQ|FAQ]]
